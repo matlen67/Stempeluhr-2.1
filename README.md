@@ -14,13 +14,18 @@ Arbeitszeiterfassung für Android.
 - Excel- und PDF-Export
 - Datensicherung und Wiederherstellung
 
-## Installation
+## Installation auf dem Android-Smartphone
 
-1. APK aus dem gewünschten Release herunterladen.
-2. APK auf dem Android-Gerät öffnen und gegebenenfalls die Installation aus dieser Quelle erlauben.
-3. Stempeluhr installieren oder aktualisieren.
+1. Öffne auf deinem Smartphone die [Downloadseite (Releases)](https://github.com/matlen67/Stempeluhr-2.1/releases).
+2. Wähle die aktuelle Version aus und tippe unter **Assets** auf die Datei mit der Endung **.apk** (nicht auf „Source code“).
+3. Bestätige gegebenenfalls den Download und öffne anschließend die heruntergeladene APK über die Download-Benachrichtigung oder den Ordner „Downloads“.
+4. Falls Android die Installation blockiert, tippe auf **Einstellungen** und aktiviere **Aus dieser Quelle zulassen** für den verwendeten Browser oder Dateimanager. Die Bezeichnung kann je nach Smartphone abweichen. Bei Android 6 und 7 findest du die Option „Unbekannte Quellen“ in den Sicherheitseinstellungen.
+5. Kehre zur APK zurück und tippe auf **Installieren** bzw. **Aktualisieren**.
+6. Nach der Installation kannst du die zuvor erteilte Berechtigung wieder deaktivieren.
 
-Vor einem Update empfiehlt sich eine Datensicherung. Android 6.0 oder neuer wird vorausgesetzt.
+**Bei einem Update:** Die bisherige App nicht deinstallieren. Bei einer regulären Aktualisierung bleiben die vorhandenen Daten erhalten. Erstelle trotzdem vorher eine Datensicherung in der Stempeluhr.
+
+Android 6.0 oder neuer wird vorausgesetzt. Lade die APK ausschließlich aus diesem offiziellen Repository herunter.
 
 Dieses Repository dient der Bereitstellung der App. Der Quellcode wird nicht veröffentlicht.
 
