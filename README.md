@@ -14,6 +14,8 @@ Arbeitszeiterfassung für Android.
 - Excel- und PDF-Export
 - Datensicherung und Wiederherstellung
 
+Stempeluhr 2.1 passt zu Nutzern, die ihre eigene Arbeitszeit als Nachweise erfassen möchten. Die App ist nicht zur Teamverwaltung oder als Projektmanagement gedacht.
+
 ## Installation auf dem Android-Smartphone
 
 1. Öffne auf deinem Smartphone die [Downloadseite (Releases)](https://github.com/matlen67/Stempeluhr-2.1/releases).
