@@ -2,10 +2,6 @@
 
 Arbeitszeiterfassung für Android.
 
-## Download
-
-[Zur APK und Versionsübersicht](https://github.com/matlen67/Stempeluhr-2.1/releases)
-
 ## Funktionen
 
 - Arbeitszeiten, Pausen und Überstunden erfassen
@@ -15,6 +11,12 @@ Arbeitszeiterfassung für Android.
 - Datensicherung und Wiederherstellung
 
 Stempeluhr 2.1 passt zu Nutzern, die ihre eigene Arbeitszeit als Nachweis erfassen möchten. Die App ist nicht zur Teamverwaltung oder als Projektmanagement gedacht.
+
+## Download
+
+[Zur APK-Download und Versionsübersicht](https://github.com/matlen67/Stempeluhr-2.1/releases)
+
+##
 
 ## Installation auf dem Android-Smartphone
 
