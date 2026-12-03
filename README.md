@@ -23,3 +23,5 @@ Arbeitszeiterfassung für Android.
 Vor einem Update empfiehlt sich eine Datensicherung. Android 6.0 oder neuer wird vorausgesetzt.
 
 Dieses Repository dient der Bereitstellung der App. Der Quellcode wird nicht veröffentlicht.
+
+<img width="300" height="6007" alt="Screenshot_2021-10-31-05-15-07-238_de matlen67 stempeluhr21" src="https://github.com/user-attachments/assets/b539aa3a-ba60-4845-bf37-6415c930f5c4" /> 
