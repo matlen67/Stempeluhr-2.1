@@ -27,7 +27,8 @@ Dieses Repository dient der Bereitstellung der App. Der Quellcode wird nicht ver
 
 <img width="300" height="600" alt="Screenshot_2026-12-03-13-30-54-862" src="https://github.com/user-attachments/assets/526b70a7-8b9a-49ce-8c33-345ed11dd606" />  <img width="300" height="600" alt="Screenshot_2026-12-03-13-31-24-857" src="https://github.com/user-attachments/assets/ceeb754b-6129-4204-b1a7-b97e9ff6d9df" />
 
-<img width="300" height="600" alt="Screenshot_2026-12-03-13-34-05-154" src="https://github.com/user-attachments/assets/1776f7a9-8c15-4e95-8913-dff787ad1535" />  <img width="300" height="600" alt="Screenshot_2026-12-03-13-45-56-933" src="https://github.com/user-attachments/assets/b83278d0-215e-4cb8-81f6-d485962a2a33" />
+<img width="300" height="600" alt="Screenshot_2026-12-03-13-34-05-154" src="https://github.com/user-attachments/assets/1776f7a9-8c15-4e95-8913-dff787ad1535" />  <img width="300" height="600" alt="Screenshot_2026-12-03-14-04-34-436" src="https://github.com/user-attachments/assets/78f5cb6e-9152-4f6e-a4ad-6a7f2b2a3970" />
+
 
 
 
