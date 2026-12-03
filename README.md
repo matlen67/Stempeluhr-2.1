@@ -1,4 +1,4 @@
-# Stempeluhr 2.1
+# <img src="./ic_launcher-web.png" width="48" height="48" alt="Stempeluhr Logo" /> Stempeluhr 2.1
 
 Arbeitszeiterfassung für Android.
 
