@@ -12,6 +12,9 @@ Arbeitszeiterfassung für Android.
 
 Stempeluhr 2.1 passt zu Nutzern, die ihre eigene Arbeitszeit als Nachweis erfassen möchten. Die App ist nicht zur Teamverwaltung oder als Projektmanagement gedacht.
 
+> [!IMPORTANT]
+>  Bitte vor jeglicher Änderung (Update/Neuinstallation) an der Stempeluhr 2.1 App ein Backup aus der App heraus anlegen und gut Sichern, eine verlorengegangene Datenbank kann nicht wieder hergestellt werden.
+
 ## Download
 
 [Zur APK-Download und Versionsübersicht](https://github.com/matlen67/Stempeluhr-2.1/releases)
