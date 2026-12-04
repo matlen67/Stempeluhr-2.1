@@ -20,7 +20,7 @@ Stempeluhr 2.1 passt zu Nutzern, die ihre eigene Arbeitszeit als Nachweis erfass
 
 ## Installation auf dem Android-Smartphone
 
-1. Öffne auf deinem Smartphone die [Downloadseite (Releases)](https://github.com/matlen67/Stempeluhr-2.1/releases).
+1. Öffne auf deinem Smartphone die [Downloadseite](https://github.com/matlen67/Stempeluhr-2.1/releases)
 2. Wähle die aktuelle Version aus und tippe unter **Assets** auf die Datei mit der Endung **.apk** (nicht auf „Source code“).
 3. Bestätige gegebenenfalls den Download und öffne anschließend die heruntergeladene APK über die Download-Benachrichtigung oder den Ordner „Downloads“.
 4. Falls Android die Installation blockiert, tippe auf **Einstellungen** und aktiviere **Aus dieser Quelle zulassen** für den verwendeten Browser oder Dateimanager. Die Bezeichnung kann je nach Smartphone abweichen. Bei Android 6 und 7 findest du die Option „Unbekannte Quellen“ in den Sicherheitseinstellungen.
