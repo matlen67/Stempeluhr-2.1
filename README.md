@@ -12,6 +12,14 @@ Arbeitszeiterfassung für Android.
 
 Stempeluhr 2.1 passt zu Nutzern, die ihre eigene Arbeitszeit als Nachweis erfassen möchten. Die App ist nicht zur Teamverwaltung oder als Projektmanagement gedacht.
 
+## Datenschutz und Nutzungshinweise
+
+Stempeluhr 2.1 ist ein kostenloses, privates Hobbyprojekt. Informationen zur lokalen Datenspeicherung, Updateprüfung und Eigenverantwortung findest du hier:
+
+[Datenschutz, Hobbyprojekt und Haftungshinweise](./DATENSCHUTZ.md)
+
+<br>
+
 > [!IMPORTANT]
 >  Bitte vor jeglicher Änderung (Update/Neuinstallation) an der Stempeluhr 2.1 App ein Backup aus der App heraus anlegen und gut Sichern, eine verlorengegangene Datenbank kann nicht wieder hergestellt werden.
 
@@ -41,8 +49,3 @@ Dieses Repository dient der Bereitstellung der App. Der Quellcode wird nicht ver
 
 <img width="300" height="600" alt="Screenshot_2026-12-03-13-34-05-154" src="https://github.com/user-attachments/assets/1776f7a9-8c15-4e95-8913-dff787ad1535" />  <img width="300" height="600" alt="Screenshot_2026-12-03-14-04-34-436" src="https://github.com/user-attachments/assets/78f5cb6e-9152-4f6e-a4ad-6a7f2b2a3970" />
 
-## Datenschutz und Nutzungshinweise
-
-Stempeluhr 2.1 ist ein kostenloses, privates Hobbyprojekt. Informationen zur lokalen Datenspeicherung, Updateprüfung und Eigenverantwortung findest du hier:
-
-[Datenschutz, Hobbyprojekt und Haftungshinweise](./DATENSCHUTZ.md)
